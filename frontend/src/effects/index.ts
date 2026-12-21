@@ -64,6 +64,7 @@ import topography from "./pixi/topography";
 
 // Original effects written for this project (not ports).
 import circularCamPulse from "./pixi/circular-cam-pulse";
+import fluidCircleMask from "./three/fluid-circle-mask";
 import fluidRingCam from "./three/fluid-ring-cam";
 import gradientFrame from "./pixi/gradient-frame";
 
@@ -176,6 +177,7 @@ export const effects: EffectModule[] = [
   fluidText,
   topography,
   circularCamPulse,
+  fluidCircleMask,
   fluidRingCam,
   gradientFrame,
   chatTyping,
@@ -267,6 +269,7 @@ export {
   fluidText,
   topography,
   circularCamPulse,
+  fluidCircleMask,
   fluidRingCam,
   gradientFrame,
   chatTyping,
